@@ -2,6 +2,8 @@
 name = "sigmaos_agent_policy"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS agent-policy component"
 
 [lib]
 name = "sigmaos_agent_policy"
