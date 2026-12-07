@@ -7,3 +7,9 @@ tier = 3
 [capabilities]
 contract_version = "1.0.0"
 principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources", "Minimal-Kernel"]
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-auth-agents"
+date = "2026-12-07"
+note = "Identical 128-line Supervisor scaffold consolidated into SigmaOS-auth-agents (working implementation); repo archived (reversible via unarchive)."
