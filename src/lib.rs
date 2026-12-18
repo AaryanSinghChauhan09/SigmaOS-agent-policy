@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! Sandboxing, capability restrictions, secrets, and audit logs
 //!
 //! Subsystem component of SigmaOS following core architectural principles:
