@@ -1,6 +1,6 @@
 # SigmaOS-agent-policy
 
-GitHub description is a placeholder; component scope remains unclassified.
+Sandboxing, capability restrictions, secrets, and audit logs.
 
 ## Overview
 
