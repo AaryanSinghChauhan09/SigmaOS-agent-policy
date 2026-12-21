@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-agent-policy"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub — consolidated into SigmaOS-auth-agents"
 version = "0.1.0"
 tier = 3
 
