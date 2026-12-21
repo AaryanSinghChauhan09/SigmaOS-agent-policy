@@ -4,7 +4,7 @@ Sandboxing, capability restrictions, secrets, and audit logs.
 
 ## Overview
 
-`SigmaOS-agent-policy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-agent-policy` — Scaffold stub — consolidated into SigmaOS-auth-agents. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
