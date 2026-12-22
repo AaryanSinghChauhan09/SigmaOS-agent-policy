@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Sandboxing, capability restrictions, secrets, and audit logs.
+- **Description:** Scaffold stub — consolidated into SigmaOS-auth-agents
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agent-policy` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
